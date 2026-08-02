@@ -394,7 +394,7 @@ All findings are derived directly from the 10,000-record analytical sample. Thes
 
 2. **Reprice or restrict small business loans.** Raise interest rates on small business originations to compensate for the higher default rate, or cap the loan amount. If repricing pushes out demand, consider exiting the segment entirely.
 
-3. **Implement geographic DTI overlays.** For applications originating from high-charge-off states (OK, LA, AR, MS), apply tighter DTI caps — for example, a maximum of 25% versus the standard 35%.
+3. **Implement geographic DTI overlays.** For applications originating from high-charge-off states (OK, LA, AR, MS), apply tighter DTI caps - for example, a maximum of 25% versus the standard 35%.
 
 4. **Review income verification effectiveness.** If verified-income borrowers are defaulting at similar rates to unverified borrowers, the verification process is not adding value. Audit verification procedures for completeness and accuracy.
 
@@ -577,7 +577,7 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 ## 23. Author
 
 **Arnab Das**  
-Data Engineer · Business Intelligence Engineer
+Aspiring Data Analyst | SQL • Python • MySQL • Power BI
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/imarnabds)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnabdas05/)
