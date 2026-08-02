@@ -1,0 +1,57 @@
+column_name,data_type,description,source_or_derived
+id,INTEGER,Unique loan identifier,Source
+loan_amnt,DECIMAL,"The listed amount applied for by the borrower. If at some point in time the credit department reduces the loan amount, it will be reflected in this value.",Source
+funded_amnt,DECIMAL,Total amount committed to the loan at that point in time,Source
+term,VARCHAR,Number of payments on the loan. Values are in months and can be either 36 or 60,Source
+term_months,INTEGER,Loan term extracted as an integer (36 or 60) from the raw term string,Derived
+int_rate,DECIMAL,Interest rate on the loan as a percentage,Source
+installment,DECIMAL,Monthly payment owed by the borrower if the loan originates,Source
+purpose,VARCHAR,Category provided by the borrower for the loan request (e.g. debt_consolidation),Source
+title,VARCHAR,Loan title provided by the borrower,Source
+emp_title,VARCHAR,Job title supplied by the borrower when applying for the loan,Source
+emp_length,VARCHAR,Employment length in text format (e.g. 10+ years),Source
+emp_length_years,DECIMAL,"Employment length converted to a numeric value. < 1 year = 0, 10+ years = 10, Unknown = NULL",Derived
+home_ownership,VARCHAR,Home ownership status provided by the borrower (RENT / OWN / MORTGAGE),Source
+annual_inc,DECIMAL,Self-reported annual income of the borrower,Source
+zip_code,VARCHAR,First 3 digits of the zip code provided by the borrower in the loan application,Source
+addr_state,VARCHAR,State provided by the borrower in the loan application (2-letter code),Source
+verification_status,VARCHAR,Whether the borrower's income was verified (Not Verified / Source Verified / Verified),Source
+dti,DECIMAL,"Debt-to-income ratio: ratio of total monthly debt payments divided by self-reported monthly income, excluding the requested loan",Source
+dti_band,VARCHAR,"DTI categorised into risk bands: 0-10, 10-20, 20-30, 30-40, 40+",Derived
+dti_outlier_flag,INTEGER,"Binary flag (1 = outlier). Loans with DTI > 100 are flagged as statistical outliers",Derived
+fico_range_low,DECIMAL,Lower boundary of the FICO score range reported at loan origination,Source
+fico_range_high,DECIMAL,Upper boundary of the FICO score range reported at loan origination,Source
+fico_score,DECIMAL,"Mid-point FICO score, calculated as (fico_range_low + fico_range_high) / 2",Derived
+fico_band,VARCHAR,"FICO score categorised into standard credit tiers: Poor (<580), Fair (580-669), Good (670-739), Very Good (740-799), Exceptional (800+)",Derived
+earliest_cr_line,VARCHAR,Month the borrower's earliest reported credit line was opened,Source
+open_acc,INTEGER,Number of open credit lines in the borrower's credit file,Source
+total_acc,INTEGER,Total number of credit lines currently in the borrower's credit file,Source
+revol_bal,DECIMAL,Total credit revolving balance,Source
+revol_util,DECIMAL,"Revolving line utilization rate, or the amount of credit the borrower is using relative to all available revolving credit. Null values are median-imputed.",Source
+inq_last_6mths,INTEGER,Number of inquiries in the past 6 months,Source
+delinq_2yrs,INTEGER,Number of 30+ days past-due delinquencies in the borrower's credit file in the past 2 years,Source
+mths_since_last_delinq,INTEGER,Number of months since the borrower's last delinquency,Source
+pub_rec,INTEGER,Number of derogatory public records,Source
+loan_status,VARCHAR,"Current status of the loan (Fully Paid, Charged Off, Current, Late, In Grace Period)",Source
+performance_category,VARCHAR,"Engineered category mapping loan_status to: Paid, Performing, Early Delinquency, Serious Delinquency, Charged Off, Other/Review",Derived
+default_flag,DECIMAL,"Binary default outcome flag: 0 = Fully Paid, 1 = Charged Off, NULL = Unresolved",Derived
+resolved_flag,INTEGER,"1 if the loan has reached a terminal state (Fully Paid or Charged Off), 0 if still active",Derived
+delinquent_flag,INTEGER,"1 if the borrower is currently delinquent (Late 16-30 days, Late 31-120 days, or In Grace Period)",Derived
+issue_d,VARCHAR,Month the loan was funded (raw string format e.g. Jan-2015),Source
+issue_date,DATE,Loan funding date parsed to a proper date type,Derived
+issue_year,INTEGER,Year extracted from the issue date,Derived
+issue_month,INTEGER,Month extracted from the issue date (1-12),Derived
+issue_quarter,INTEGER,Quarter extracted from the issue date (1-4),Derived
+last_pymnt_d,VARCHAR,Last month a payment was received on the loan (raw string),Source
+last_payment_date,DATE,Last payment date parsed to a proper date type. NULL for 7 loans with no payment history.,Derived
+total_pymnt,DECIMAL,Total payments received to date,Source
+total_pymnt_inv,DECIMAL,Total payments received by investors for this loan,Source
+total_rec_prncp,DECIMAL,Principal amount received to date,Source
+total_rec_int,DECIMAL,Interest amount received to date,Source
+total_rec_late_fee,DECIMAL,Late fees received to date,Source
+recoveries,DECIMAL,Post-charge-off gross recovery amount,Source
+collection_recovery_fee,DECIMAL,Post-charge-off collection fees,Source
+out_prncp,DECIMAL,Remaining outstanding principal on the note,Source
+out_prncp_inv,DECIMAL,Remaining outstanding principal for investors on the note,Source
+grade,VARCHAR,"Lending Club assigned loan grade (A through G), where A is lowest risk",Source
+sub_grade,VARCHAR,"Lending Club assigned loan subgrade (e.g. A1 through G5), providing finer-grained risk classification",Source

@@ -1,0 +1,17 @@
+# Core Data Science
+pandas==2.2.3
+numpy==2.2.6
+
+# Visualization
+matplotlib==3.10.3
+
+# Jupyter
+jupyter==1.1.1
+notebook==7.4.4
+ipykernel==6.29.5
+
+# MySQL Connector (for direct Python-to-MySQL workflows)
+mysql-connector-python==9.3.0
+
+# Utilities
+python-dotenv==1.1.1
