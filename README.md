@@ -445,7 +445,7 @@ All findings are derived directly from the 10,000-record analytical sample. Thes
 ### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/Banking-Credit-Risk-Analytics.git
+git clone https://github.com/imarnabds/Banking-Credit-Risk-Analytics.git
 cd Banking-Credit-Risk-Analytics
 ```
 
@@ -576,12 +576,12 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 ## 23. Author
 
-**[Your Name]**  
+**Arnab Das**  
 Data Engineer · Business Intelligence Engineer
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourusername)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/imarnabds)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnabdas05/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ad.arnab03@gmail.com)
 
 ---
 
