@@ -85,3 +85,11 @@ Thumbs.db
 secrets.json
 config_local.py
 credentials.json
+
+# =============================================================================
+# Web Build & Vercel Local Artifacts
+# =============================================================================
+node_modules/
+.vercel/
+dist/
+

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Credit Risk Intelligence Platform — Banking Loan Portfolio Analytics</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="description" content="Interactive Credit Risk & Loan Portfolio Intelligence Platform built on a 10,000-record Lending Club analytical sample." />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('crp_theme');
+        var theme = (saved === 'light' || saved === 'dark') ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/src/styles/theme.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="boot-shell">
+      <div class="boot-spinner"></div>
+      <p>Loading Credit Risk Intelligence Platform (10,000 loan records)...</p>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
